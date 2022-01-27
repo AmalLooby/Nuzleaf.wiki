@@ -1,3 +1,2 @@
-Welcome to the Nuzleaf wiki!
+The Movement I want to achieve for my game is similar to movement shooter games like Apex Legends, Ghost Runner or Titanfall. I want to link certain abilities or functions of the character to the character velocity. making it situational when certain moves are activated. I want to achieve a level of difficulty with my game, but one that is also fun and enjoyable to play.
 
-https://catlikecoding.com/unity/tutorials/movement/![](https://i.pinimg.com/564x/2a/36/cf/2a36cf4bdbc35b7a6553f3ce2e7f1ebc.jpg)
